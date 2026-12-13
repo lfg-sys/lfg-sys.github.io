@@ -119,7 +119,7 @@ def page(g):
   <p><b>Swipe through real gameplay, save the games you like and get told when they go on sale.</b></p>
   <a class="button" href="{GET_APP}">Get Looking For Game</a>
 </section>
-<p class="foot">Game details from <a href="https://www.igdb.com">IGDB</a>; video from YouTube. <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></p>
+<p class="foot">Games metadata is powered by <a href="https://www.igdb.com">IGDB.com</a>. Video from YouTube. <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></p>
 </main>
 <script src="/g/game.js" defer></script>
 </body>
